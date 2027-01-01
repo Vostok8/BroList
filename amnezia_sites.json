@@ -49,7 +49,7 @@
   },
   {
     "hostname" : "account.apple.com",
-    "ip" : "17.111.105.225"
+    "ip" : "17.23.96.2"
   },
   {
     "hostname" : "account.ui.com",
@@ -69,51 +69,51 @@
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:200:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:c00:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:2a00:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:1200:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:4000:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:4c00:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:5200:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:5600:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:5c00:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:7e00:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:c600:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:9e00:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:ce00:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:e400:17:ebad:700:93a1"
   },
   {
     "hostname" : "account.ui.com",
-    "ip" : "2600:9000:28a0:f400:17:ebad:700:93a1"
+    "ip" : "2600:9000:28a0:fa00:17:ebad:700:93a1"
   },
   {
     "hostname" : "accounts.nike.com",
-    "ip" : "23.62.168.101"
+    "ip" : "23.220.128.79"
   },
   {
     "hostname" : "accounts.nike.com",
-    "ip" : "2600:1408:5400:48d::a8a"
+    "ip" : "2600:1408:c400:1886::a8a"
   },
   {
     "hostname" : "accounts.nike.com",
-    "ip" : "2600:1408:5400:48f::a8a"
+    "ip" : "2600:1408:c400:188a::a8a"
   },
   {
     "hostname" : "accounts.spotify.com",
-    "ip" : "140.248.151.42"
+    "ip" : "146.75.39.42"
   },
   {
     "hostname" : "accounts.spotify.com",
@@ -149,7 +149,7 @@
   },
   {
     "hostname" : "aiprice.com",
-    "ip" : "47.246.22.169"
+    "ip" : "47.246.22.141"
   },
   {
     "hostname" : "amazon.com",
@@ -181,7 +181,11 @@
   },
   {
     "hostname" : "amnezia.org",
-    "ip" : "2600:9000:2269:2a00:c:98f:3840:93a1"
+    "ip" : "2600:9000:2269:c00:c:98f:3840:93a1"
+  },
+  {
+    "hostname" : "amnezia.org",
+    "ip" : "2600:9000:2269:3600:c:98f:3840:93a1"
   },
   {
     "hostname" : "amnezia.org",
@@ -189,19 +193,15 @@
   },
   {
     "hostname" : "amnezia.org",
-    "ip" : "2600:9000:2269:4e00:c:98f:3840:93a1"
+    "ip" : "2600:9000:2269:5600:c:98f:3840:93a1"
   },
   {
     "hostname" : "amnezia.org",
-    "ip" : "2600:9000:2269:7a00:c:98f:3840:93a1"
+    "ip" : "2600:9000:2269:8400:c:98f:3840:93a1"
   },
   {
     "hostname" : "amnezia.org",
-    "ip" : "2600:9000:2269:a000:c:98f:3840:93a1"
-  },
-  {
-    "hostname" : "amnezia.org",
-    "ip" : "2600:9000:2269:ae00:c:98f:3840:93a1"
+    "ip" : "2600:9000:2269:c200:c:98f:3840:93a1"
   },
   {
     "hostname" : "amnezia.org",
@@ -209,7 +209,7 @@
   },
   {
     "hostname" : "amnezia.org",
-    "ip" : "2600:9000:2269:fc00:c:98f:3840:93a1"
+    "ip" : "2600:9000:2269:cc00:c:98f:3840:93a1"
   },
   {
     "hostname" : "anthropic.com",
@@ -281,15 +281,11 @@
   },
   {
     "hostname" : "api.github.com",
-    "ip" : "140.82.114.5"
+    "ip" : "140.82.114.6"
   },
   {
     "hostname" : "api.nike.com",
     "ip" : "23.212.251.201"
-  },
-  {
-    "hostname" : "api.nike.com",
-    "ip" : "23.212.251.209"
   },
   {
     "hostname" : "api.nike.com",
@@ -373,19 +369,19 @@
   },
   {
     "hostname" : "appleid.cdn-apple.com",
-    "ip" : "23.15.3.131"
+    "ip" : "23.210.73.84"
   },
   {
     "hostname" : "appleid.cdn-apple.com",
-    "ip" : "23.15.3.134"
+    "ip" : "23.210.73.230"
   },
   {
     "hostname" : "appleid.cdn-apple.com",
-    "ip" : "2600:1408:a:203::170f:383"
+    "ip" : "2600:141b:1c00:30::1739:5a67"
   },
   {
     "hostname" : "appleid.cdn-apple.com",
-    "ip" : "2600:1408:a:203::170f:386"
+    "ip" : "2600:141b:1c00:30::1739:5a71"
   },
   {
     "hostname" : "apresolve.spotify.com",
@@ -465,35 +461,35 @@
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:1000:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:a00:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:2400:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:2000:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:5e00:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:5400:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:7200:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:6400:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:7c00:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:8a00:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:8400:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:9600:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:9400:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:c800:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian-3p.com",
-    "ip" : "2600:9000:250b:9c00:14:b334:a3c0:93a1"
+    "ip" : "2600:9000:250b:d000:14:b334:a3c0:93a1"
   },
   {
     "hostname" : "atlassian.com",
@@ -517,11 +513,11 @@
   },
   {
     "hostname" : "audio-fa.scdn.co",
-    "ip" : "146.75.30.248"
+    "ip" : "140.248.150.248"
   },
   {
     "hostname" : "audio-fa.scdn.co",
-    "ip" : "2a04:4e42:77::760"
+    "ip" : "2a04:4e42:95::760"
   },
   {
     "hostname" : "audiopipe.suno.ai",
@@ -541,27 +537,27 @@
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:c00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:5000:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:1200:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:6200:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:3400:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:6800:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:4c00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:6c00:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:cc00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:a800:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:da00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:bc00:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "audiopipe.suno.ai",
@@ -569,7 +565,7 @@
   },
   {
     "hostname" : "audiopipe.suno.ai",
-    "ip" : "2600:9000:27cb:e800:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:e400:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "auth.openai.com",
@@ -741,15 +737,15 @@
   },
   {
     "hostname" : "browser-intake-datadoghq.com",
-    "ip" : "2600:1f18:24e6:b900:633c:1d50:cbd8:2a53"
+    "ip" : "2600:1f18:24e6:b900:2d16:a724:7ca3:5c63"
   },
   {
     "hostname" : "browser-intake-datadoghq.com",
-    "ip" : "2600:1f18:24e6:b901:fbdc:7182:a89c:6101"
+    "ip" : "2600:1f18:24e6:b901:72e3:1bfe:b271:96b2"
   },
   {
     "hostname" : "browser-intake-datadoghq.com",
-    "ip" : "2600:1f18:24e6:b902:b031:28ae:e5c:782b"
+    "ip" : "2600:1f18:24e6:b902:a46c:a4a6:87fe:c14c"
   },
   {
     "hostname" : "c.static-nike.com",
@@ -757,7 +753,7 @@
   },
   {
     "hostname" : "c.static-nike.com",
-    "ip" : "2a04:4e42:95::536"
+    "ip" : "2a04:4e42:79::536"
   },
   {
     "hostname" : "catappult.io",
@@ -821,31 +817,31 @@
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:2a00:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:1600:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:4600:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:4200:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:4c00:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:4a00:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:6c00:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:8800:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:8200:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:9800:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:dc00:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:aa00:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn1.suno.ai",
-    "ip" : "2600:9000:2202:de00:9:a3a2:37c0:93a1"
+    "ip" : "2600:9000:2202:ec00:9:a3a2:37c0:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
@@ -865,23 +861,23 @@
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:1200:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:3000:15:64f8:4200:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:6000:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:3400:15:64f8:4200:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:7a00:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:4400:15:64f8:4200:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:8a00:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:6800:15:64f8:4200:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:8c00:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:7200:15:64f8:4200:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
@@ -889,15 +885,15 @@
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:cc00:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:bc00:15:64f8:4200:93a1"
   },
   {
     "hostname" : "cdn2.suno.ai",
-    "ip" : "2600:9000:20ea:f800:15:64f8:4200:93a1"
+    "ip" : "2600:9000:20ea:f400:15:64f8:4200:93a1"
   },
   {
     "hostname" : "certs.apple.com",
-    "ip" : "17.253.21.135"
+    "ip" : "17.253.21.134"
   },
   {
     "hostname" : "certs.apple.com",
@@ -905,11 +901,11 @@
   },
   {
     "hostname" : "certs.apple.com",
-    "ip" : "2620:149:a10:f000::134"
+    "ip" : "2620:149:a10:f000::133"
   },
   {
     "hostname" : "certs.apple.com",
-    "ip" : "2620:149:a10:f000::135"
+    "ip" : "2620:149:a10:f000::142"
   },
   {
     "hostname" : "cf-preview-media.sndcdn.com",
@@ -1005,7 +1001,7 @@
   },
   {
     "hostname" : "codeload.github.com",
-    "ip" : "140.82.114.10"
+    "ip" : "140.82.113.9"
   },
   {
     "hostname" : "comments.app",
@@ -1061,19 +1057,11 @@
   },
   {
     "hostname" : "courier.push.apple.com",
-    "ip" : "17.57.147.4"
+    "ip" : "17.57.144.54"
   },
   {
     "hostname" : "courier.push.apple.com",
-    "ip" : "17.57.147.5"
-  },
-  {
-    "hostname" : "courier.push.apple.com",
-    "ip" : "17.57.147.6"
-  },
-  {
-    "hostname" : "courier.push.apple.com",
-    "ip" : "17.57.147.7"
+    "ip" : "17.57.144.55"
   },
   {
     "hostname" : "crl.apple.com",
@@ -1081,15 +1069,15 @@
   },
   {
     "hostname" : "crl.apple.com",
-    "ip" : "17.253.21.146"
+    "ip" : "17.253.21.150"
   },
   {
     "hostname" : "crl.apple.com",
-    "ip" : "2620:149:a10:f000::132"
+    "ip" : "2620:149:a10:f000::149"
   },
   {
     "hostname" : "crl.apple.com",
-    "ip" : "2620:149:a10:f000::140"
+    "ip" : "2620:149:a10:f000::150"
   },
   {
     "hostname" : "cyanite.ai",
@@ -1121,31 +1109,31 @@
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:2200:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:2e00:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:7000:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:7400:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:a200:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:8e00:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:aa00:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:b000:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:be00:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:b200:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:c600:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:d600:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lb3d8e434rsy.cloudfront.net",
-    "ip" : "2600:9000:201d:d000:5:322e:3080:93a1"
+    "ip" : "2600:9000:201d:fc00:5:322e:3080:93a1"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
@@ -1165,7 +1153,7 @@
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:1400:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:0:19:fa33:18c0:21"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
@@ -1173,27 +1161,27 @@
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:2e00:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:3a00:19:fa33:18c0:21"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:5000:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:5e00:19:fa33:18c0:21"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:9a00:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:ae00:19:fa33:18c0:21"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:a600:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:ca00:19:fa33:18c0:21"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:b000:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:d000:19:fa33:18c0:21"
   },
   {
     "hostname" : "d2lwuy8qc234o3.cloudfront.net",
-    "ip" : "2600:9000:2508:e600:19:fa33:18c0:21"
+    "ip" : "2600:9000:2508:d200:19:fa33:18c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
@@ -1213,31 +1201,31 @@
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:1400:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:3600:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:2800:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:4600:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:6600:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:5800:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:6a00:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:5c00:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:7800:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:8600:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:ba00:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:dc00:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
-    "ip" : "2600:9000:24f2:c400:e:6306:64c0:21"
+    "ip" : "2600:9000:24f2:ee00:e:6306:64c0:21"
   },
   {
     "hostname" : "dagzs5rzxs2oj.cloudfront.net",
@@ -1321,19 +1309,15 @@
   },
   {
     "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:800:1a:81f:4740:93a1"
+    "ip" : "2600:9000:27cb:1600:1a:81f:4740:93a1"
   },
   {
     "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:4400:1a:81f:4740:93a1"
+    "ip" : "2600:9000:27cb:3400:1a:81f:4740:93a1"
   },
   {
     "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:5200:1a:81f:4740:93a1"
-  },
-  {
-    "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:6600:1a:81f:4740:93a1"
+    "ip" : "2600:9000:27cb:7400:1a:81f:4740:93a1"
   },
   {
     "hostname" : "dl.ui.com",
@@ -1341,15 +1325,19 @@
   },
   {
     "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:ba00:1a:81f:4740:93a1"
+    "ip" : "2600:9000:27cb:7c00:1a:81f:4740:93a1"
   },
   {
     "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:c600:1a:81f:4740:93a1"
+    "ip" : "2600:9000:27cb:9000:1a:81f:4740:93a1"
   },
   {
     "hostname" : "dl.ui.com",
-    "ip" : "2600:9000:27cb:d000:1a:81f:4740:93a1"
+    "ip" : "2600:9000:27cb:9200:1a:81f:4740:93a1"
+  },
+  {
+    "hostname" : "dl.ui.com",
+    "ip" : "2600:9000:27cb:ae00:1a:81f:4740:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
@@ -1369,27 +1357,27 @@
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:c00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:5000:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:1200:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:6200:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:3400:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:6800:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:4c00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:6c00:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:cc00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:a800:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:da00:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:bc00:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
@@ -1397,7 +1385,7 @@
   },
   {
     "hostname" : "dn3ebm5xp8ng9.cloudfront.net",
-    "ip" : "2600:9000:27cb:e800:a:ff75:6e40:93a1"
+    "ip" : "2600:9000:27cb:e400:a:ff75:6e40:93a1"
   },
   {
     "hostname" : "docs.cyanite.ai",
@@ -1485,15 +1473,11 @@
   },
   {
     "hostname" : "facebook.com",
-    "ip" : "57.145.2.1"
+    "ip" : "57.144.198.1"
   },
   {
     "hostname" : "facebook.com",
     "ip" : "2a03:2880:f373:1:face:b00c:0:25de"
-  },
-  {
-    "hostname" : "facetime.apple.com",
-    "ip" : "17.248.228.15"
   },
   {
     "hostname" : "facetime.apple.com",
@@ -1505,15 +1489,23 @@
   },
   {
     "hostname" : "facetime.apple.com",
+    "ip" : "17.248.228.160"
+  },
+  {
+    "hostname" : "facetime.apple.com",
+    "ip" : "17.248.228.162"
+  },
+  {
+    "hostname" : "facetime.apple.com",
     "ip" : "17.248.228.164"
   },
   {
     "hostname" : "facetime.apple.com",
-    "ip" : "17.248.228.165"
+    "ip" : "2620:149:a41:880::17"
   },
   {
     "hostname" : "facetime.apple.com",
-    "ip" : "2620:149:a41:880::17"
+    "ip" : "2620:149:a41:880::1f"
   },
   {
     "hostname" : "facetime.apple.com",
@@ -1525,11 +1517,11 @@
   },
   {
     "hostname" : "facetime.apple.com",
-    "ip" : "2620:149:a41:880::5:3"
+    "ip" : "2620:149:a41:880::5:4"
   },
   {
     "hostname" : "facetime.apple.com",
-    "ip" : "2620:149:a41:880::5:4"
+    "ip" : "2620:149:a41:880::5:6"
   },
   {
     "hostname" : "fantasyflightgames.com",
@@ -1557,35 +1549,35 @@
   },
   {
     "hostname" : "fb.com",
-    "ip" : "57.144.74.1"
+    "ip" : "57.144.198.1"
   },
   {
     "hostname" : "fb.com",
-    "ip" : "2a03:2880:f31d:1:face:b00c:0:25de"
+    "ip" : "2a03:2880:f363:1:face:b00c:0:25de"
   },
   {
     "hostname" : "fb.me",
-    "ip" : "57.145.2.1"
+    "ip" : "57.144.78.1"
   },
   {
     "hostname" : "fb.me",
-    "ip" : "2a03:2880:f381:1:face:b00c:0:25de"
+    "ip" : "2a03:2880:f363:1:face:b00c:0:25de"
   },
   {
     "hostname" : "fbcdn.net",
+    "ip" : "57.144.180.1"
+  },
+  {
+    "hostname" : "fbcdn.net",
+    "ip" : "2a03:2880:f363:1:face:b00c:0:25de"
+  },
+  {
+    "hostname" : "fbsbx.com",
     "ip" : "57.144.230.1"
   },
   {
-    "hostname" : "fbcdn.net",
-    "ip" : "2a03:2880:f381:1:face:b00c:0:25de"
-  },
-  {
     "hostname" : "fbsbx.com",
-    "ip" : "57.144.74.1"
-  },
-  {
-    "hostname" : "fbsbx.com",
-    "ip" : "2a03:2880:f31d:1:face:b00c:0:25de"
+    "ip" : "2a03:2880:f35a:1:face:b00c:0:25de"
   },
   {
     "hostname" : "featureassets.org",
@@ -1725,7 +1717,7 @@
   },
   {
     "hostname" : "ghcr.io",
-    "ip" : "140.82.112.34"
+    "ip" : "140.82.113.33"
   },
   {
     "hostname" : "ghe.com",
@@ -1753,7 +1745,7 @@
   },
   {
     "hostname" : "gist.github.com",
-    "ip" : "140.82.114.3"
+    "ip" : "140.82.113.4"
   },
   {
     "hostname" : "github-releases.githubusercontent.com",
@@ -1789,7 +1781,7 @@
   },
   {
     "hostname" : "github.com",
-    "ip" : "140.82.114.3"
+    "ip" : "140.82.113.4"
   },
   {
     "hostname" : "github.io",
@@ -1809,7 +1801,7 @@
   },
   {
     "hostname" : "githubcloudusercontent.com",
-    "ip" : "140.82.113.17"
+    "ip" : "140.82.113.18"
   },
   {
     "hostname" : "githubcopilot.com",
@@ -1865,123 +1857,123 @@
   },
   {
     "hostname" : "google.com",
-    "ip" : "172.253.139.100"
+    "ip" : "192.178.155.100"
   },
   {
     "hostname" : "google.com",
-    "ip" : "172.253.139.101"
+    "ip" : "192.178.155.101"
   },
   {
     "hostname" : "google.com",
-    "ip" : "172.253.139.102"
+    "ip" : "192.178.155.102"
   },
   {
     "hostname" : "google.com",
-    "ip" : "172.253.139.113"
+    "ip" : "192.178.155.113"
   },
   {
     "hostname" : "google.com",
-    "ip" : "172.253.139.138"
+    "ip" : "192.178.155.138"
   },
   {
     "hostname" : "google.com",
-    "ip" : "172.253.139.139"
+    "ip" : "192.178.155.139"
   },
   {
     "hostname" : "google.com",
-    "ip" : "2607:f8b0:4004:c08::64"
+    "ip" : "2607:f8b0:4004:c1f::65"
   },
   {
     "hostname" : "google.com",
-    "ip" : "2607:f8b0:4004:c08::65"
+    "ip" : "2607:f8b0:4004:c1f::66"
   },
   {
     "hostname" : "google.com",
-    "ip" : "2607:f8b0:4004:c08::66"
+    "ip" : "2607:f8b0:4004:c1f::71"
   },
   {
     "hostname" : "google.com",
-    "ip" : "2607:f8b0:4004:c08::8a"
+    "ip" : "2607:f8b0:4004:c1f::8b"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "172.253.122.99"
+    "ip" : "142.250.31.99"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "172.253.122.103"
+    "ip" : "142.250.31.103"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "172.253.122.104"
+    "ip" : "142.250.31.104"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "172.253.122.105"
+    "ip" : "142.250.31.105"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "172.253.122.106"
+    "ip" : "142.250.31.106"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "172.253.122.147"
+    "ip" : "142.250.31.147"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "2607:f8b0:4004:c1f::67"
+    "ip" : "2607:f8b0:4004:c07::63"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "2607:f8b0:4004:c1f::68"
+    "ip" : "2607:f8b0:4004:c07::67"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "2607:f8b0:4004:c1f::69"
+    "ip" : "2607:f8b0:4004:c07::69"
   },
   {
     "hostname" : "googleapis.com",
-    "ip" : "2607:f8b0:4004:c1f::93"
+    "ip" : "2607:f8b0:4004:c07::93"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "142.251.111.99"
+    "ip" : "142.251.16.99"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "142.251.111.103"
+    "ip" : "142.251.16.103"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "142.251.111.104"
+    "ip" : "142.251.16.104"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "142.251.111.105"
+    "ip" : "142.251.16.105"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "142.251.111.106"
+    "ip" : "142.251.16.106"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "142.251.111.147"
+    "ip" : "142.251.16.147"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "2607:f8b0:4004:c17::67"
+    "ip" : "2607:f8b0:4004:c19::63"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "2607:f8b0:4004:c17::69"
+    "ip" : "2607:f8b0:4004:c19::67"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "2607:f8b0:4004:c17::6a"
+    "ip" : "2607:f8b0:4004:c19::68"
   },
   {
     "hostname" : "googlevideo.com",
-    "ip" : "2607:f8b0:4004:c17::93"
+    "ip" : "2607:f8b0:4004:c19::6a"
   },
   {
     "hostname" : "gramads.net",
@@ -2009,11 +2001,11 @@
   },
   {
     "hostname" : "graph.facebook.com",
-    "ip" : "57.144.74.141"
+    "ip" : "57.144.78.141"
   },
   {
     "hostname" : "graph.facebook.com",
-    "ip" : "2a03:2880:f373:8d:face:b00c:0:2"
+    "ip" : "2a03:2880:f31e:8d:face:b00c:0:2"
   },
   {
     "hostname" : "graph.org",
@@ -2037,23 +2029,23 @@
   },
   {
     "hostname" : "gsa.apple.com",
-    "ip" : "17.23.96.10"
+    "ip" : "17.179.252.2"
   },
   {
     "hostname" : "gstatic.com",
-    "ip" : "192.178.155.94"
+    "ip" : "172.253.139.94"
   },
   {
     "hostname" : "gstatic.com",
-    "ip" : "192.178.155.120"
+    "ip" : "172.253.139.120"
   },
   {
     "hostname" : "gstatic.com",
-    "ip" : "2607:f8b0:4004:c23::5e"
+    "ip" : "2607:f8b0:4004:c0b::5e"
   },
   {
     "hostname" : "gstatic.com",
-    "ip" : "2607:f8b0:4004:c23::78"
+    "ip" : "2607:f8b0:4004:c0b::78"
   },
   {
     "hostname" : "gunnar.com",
@@ -2081,7 +2073,7 @@
   },
   {
     "hostname" : "help.suno.com",
-    "ip" : "146.75.29.91"
+    "ip" : "140.248.149.91"
   },
   {
     "hostname" : "hestiacp.com",
@@ -2205,11 +2197,11 @@
   },
   {
     "hostname" : "ig.me",
-    "ip" : "57.145.2.34"
+    "ip" : "57.144.230.34"
   },
   {
     "hostname" : "ig.me",
-    "ip" : "2a03:2880:f373:22:face:b00c:0:4420"
+    "ip" : "2a03:2880:f35a:22:face:b00c:0:4420"
   },
   {
     "hostname" : "ikea.com",
@@ -2233,27 +2225,27 @@
   },
   {
     "hostname" : "incy.cc",
-    "ip" : "38.104.169.186"
+    "ip" : "37.19.207.37"
   },
   {
     "hostname" : "incy.cc",
-    "ip" : "2001:550:2:6f::f3:2"
+    "ip" : "2400:52e0:1a04::1310:1"
   },
   {
     "hostname" : "instagr.am",
+    "ip" : "57.144.78.34"
+  },
+  {
+    "hostname" : "instagr.am",
+    "ip" : "2a03:2880:f31e:22:face:b00c:0:4420"
+  },
+  {
+    "hostname" : "instagram.com",
     "ip" : "57.144.230.34"
   },
   {
-    "hostname" : "instagr.am",
-    "ip" : "2a03:2880:f373:22:face:b00c:0:4420"
-  },
-  {
     "hostname" : "instagram.com",
-    "ip" : "57.144.74.34"
-  },
-  {
-    "hostname" : "instagram.com",
-    "ip" : "2a03:2880:f31d:22:face:b00c:0:4420"
+    "ip" : "2a03:2880:f35a:22:face:b00c:0:4420"
   },
   {
     "hostname" : "intel.com",
@@ -2329,23 +2321,23 @@
   },
   {
     "hostname" : "itunes.apple.com",
-    "ip" : "2600:141b:f000:178d::2a1"
+    "ip" : "2600:141b:f000:1784::2a1"
   },
   {
     "hostname" : "itunes.apple.com",
-    "ip" : "2600:141b:f000:179a::2a1"
+    "ip" : "2600:141b:f000:178b::2a1"
   },
   {
     "hostname" : "itunes.apple.com",
-    "ip" : "2600:141b:f000:179d::2a1"
+    "ip" : "2600:141b:f000:178f::2a1"
   },
   {
     "hostname" : "itunes.apple.com",
-    "ip" : "2600:141b:f000:17a1::2a1"
+    "ip" : "2600:141b:f000:1790::2a1"
   },
   {
     "hostname" : "itunes.apple.com",
-    "ip" : "2600:141b:f000:17a2::2a1"
+    "ip" : "2600:141b:f000:1797::2a1"
   },
   {
     "hostname" : "jira.com",
@@ -2393,11 +2385,11 @@
   },
   {
     "hostname" : "lookaside.facebook.com",
-    "ip" : "57.145.2.128"
+    "ip" : "57.144.230.128"
   },
   {
     "hostname" : "lookaside.facebook.com",
-    "ip" : "2a03:2880:f31d:80:face:b00c:0:3"
+    "ip" : "2a03:2880:f31e:80:face:b00c:0:3"
   },
   {
     "hostname" : "lookaway.com",
@@ -2417,15 +2409,15 @@
   },
   {
     "hostname" : "lscache.io",
-    "ip" : "152.53.168.39"
+    "ip" : "152.53.36.14"
+  },
+  {
+    "hostname" : "lscache.io",
+    "ip" : "152.53.167.143"
   },
   {
     "hostname" : "lscache.io",
     "ip" : "152.53.169.106"
-  },
-  {
-    "hostname" : "lscache.io",
-    "ip" : "191.96.101.140"
   },
   {
     "hostname" : "m.me",
@@ -2433,7 +2425,7 @@
   },
   {
     "hostname" : "m.me",
-    "ip" : "2a03:2880:f381:8d:face:b00c:0:2"
+    "ip" : "2a03:2880:f31e:8d:face:b00c:0:2"
   },
   {
     "hostname" : "manager.us.ovhcloud.com",
@@ -2473,27 +2465,27 @@
   },
   {
     "hostname" : "messenger.com",
-    "ip" : "57.144.74.141"
-  },
-  {
-    "hostname" : "messenger.com",
-    "ip" : "2a03:2880:f31d:8d:face:b00c:0:2"
-  },
-  {
-    "hostname" : "meta.ai",
-    "ip" : "57.145.2.154"
-  },
-  {
-    "hostname" : "meta.ai",
-    "ip" : "2a03:2880:f373:9a:face:b00c:0:829c"
-  },
-  {
-    "hostname" : "meta.com",
     "ip" : "57.144.230.141"
   },
   {
+    "hostname" : "messenger.com",
+    "ip" : "2a03:2880:f31e:8d:face:b00c:0:2"
+  },
+  {
+    "hostname" : "meta.ai",
+    "ip" : "57.144.230.154"
+  },
+  {
+    "hostname" : "meta.ai",
+    "ip" : "2a03:2880:f363:9a:face:b00c:0:829c"
+  },
+  {
     "hostname" : "meta.com",
-    "ip" : "2a03:2880:f31d:8d:face:b00c:0:2"
+    "ip" : "57.144.78.141"
+  },
+  {
+    "hostname" : "meta.com",
+    "ip" : "2a03:2880:f31e:8d:face:b00c:0:2"
   },
   {
     "hostname" : "mi.cn",
@@ -2525,11 +2517,11 @@
   },
   {
     "hostname" : "mmg.whatsapp.net",
-    "ip" : "57.144.75.32"
+    "ip" : "57.144.231.32"
   },
   {
     "hostname" : "mmg.whatsapp.net",
-    "ip" : "2a03:2880:f373:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f36d:120:face:b00c:0:167"
   },
   {
     "hostname" : "modrinth.com",
@@ -2681,7 +2673,7 @@
   },
   {
     "hostname" : "npm.pkg.github.com",
-    "ip" : "48.202.248.34"
+    "ip" : "140.82.113.33"
   },
   {
     "hostname" : "oaistatic.com",
@@ -2701,7 +2693,7 @@
   },
   {
     "hostname" : "objects-origin.githubusercontent.com",
-    "ip" : "140.82.112.22"
+    "ip" : "140.82.114.21"
   },
   {
     "hostname" : "objects.githubusercontent.com",
@@ -2721,7 +2713,7 @@
   },
   {
     "hostname" : "ocsp.apple.com",
-    "ip" : "17.253.21.145"
+    "ip" : "17.253.21.133"
   },
   {
     "hostname" : "ocsp.apple.com",
@@ -2737,11 +2729,11 @@
   },
   {
     "hostname" : "ocsp.apple.com",
-    "ip" : "2620:149:a10:f000::157"
+    "ip" : "2620:149:a10:f000::146"
   },
   {
     "hostname" : "ocsp.apple.com",
-    "ip" : "2620:149:a10:f000::158"
+    "ip" : "2620:149:a10:f000::151"
   },
   {
     "hostname" : "ocsp.apple.com",
@@ -2753,11 +2745,15 @@
   },
   {
     "hostname" : "ocsp2.apple.com",
-    "ip" : "17.253.21.153"
+    "ip" : "17.253.21.134"
   },
   {
     "hostname" : "ocsp2.apple.com",
-    "ip" : "17.253.21.158"
+    "ip" : "17.253.21.145"
+  },
+  {
+    "hostname" : "ocsp2.apple.com",
+    "ip" : "17.253.251.4"
   },
   {
     "hostname" : "ocsp2.apple.com",
@@ -2765,31 +2761,27 @@
   },
   {
     "hostname" : "ocsp2.apple.com",
-    "ip" : "17.253.251.6"
+    "ip" : "2620:149:a10:f000::136"
   },
   {
     "hostname" : "ocsp2.apple.com",
-    "ip" : "2620:149:a10:f000::131"
-  },
-  {
-    "hostname" : "ocsp2.apple.com",
-    "ip" : "2620:149:a10:f000::152"
-  },
-  {
-    "hostname" : "ocsp2.apple.com",
-    "ip" : "2620:149:a2d:0:17:253:251:4"
+    "ip" : "2620:149:a10:f000::146"
   },
   {
     "hostname" : "ocsp2.apple.com",
     "ip" : "2620:149:a2d:0:17:253:251:5"
   },
   {
-    "hostname" : "open.spotify.com",
-    "ip" : "140.248.151.42"
+    "hostname" : "ocsp2.apple.com",
+    "ip" : "2620:149:a2d:0:17:253:251:6"
   },
   {
     "hostname" : "open.spotify.com",
-    "ip" : "2a04:4e42:79::810"
+    "ip" : "146.75.39.42"
+  },
+  {
+    "hostname" : "open.spotify.com",
+    "ip" : "2a04:4e42:95::810"
   },
   {
     "hostname" : "openai.com",
@@ -2905,7 +2897,7 @@
   },
   {
     "hostname" : "pkg.github.com",
-    "ip" : "48.202.248.34"
+    "ip" : "140.82.113.33"
   },
   {
     "hostname" : "platform.openai.com",
@@ -2925,11 +2917,11 @@
   },
   {
     "hostname" : "platform.suno.com",
-    "ip" : "64.239.109.1"
+    "ip" : "64.239.109.129"
   },
   {
     "hostname" : "platform.suno.com",
-    "ip" : "64.239.123.1"
+    "ip" : "64.239.123.129"
   },
   {
     "hostname" : "playback.media-streaming.soundcloud.cloud",
@@ -2961,7 +2953,7 @@
   },
   {
     "hostname" : "pps.whatsapp.net",
-    "ip" : "57.144.75.32"
+    "ip" : "57.144.79.32"
   },
   {
     "hostname" : "pps.whatsapp.net",
@@ -3193,27 +3185,27 @@
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:6400:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:1e00:13:7da8:e380:93a1"
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:6600:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:2a00:13:7da8:e380:93a1"
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:6c00:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:5400:13:7da8:e380:93a1"
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:9200:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:5600:13:7da8:e380:93a1"
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:9800:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:5a00:13:7da8:e380:93a1"
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:aa00:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:7800:13:7da8:e380:93a1"
   },
   {
     "hostname" : "s.prod.suno.com",
@@ -3221,7 +3213,7 @@
   },
   {
     "hostname" : "s.prod.suno.com",
-    "ip" : "2600:9000:27cb:f600:13:7da8:e380:93a1"
+    "ip" : "2600:9000:27cb:d000:13:7da8:e380:93a1"
   },
   {
     "hostname" : "sagernet.org",
@@ -3241,11 +3233,11 @@
   },
   {
     "hostname" : "scontent.whatsapp.net",
-    "ip" : "57.145.3.32"
+    "ip" : "57.144.199.32"
   },
   {
     "hostname" : "scontent.whatsapp.net",
-    "ip" : "2a03:2880:f381:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f373:120:face:b00c:0:167"
   },
   {
     "hostname" : "secure-store.nike.com",
@@ -3297,11 +3289,11 @@
   },
   {
     "hostname" : "sophos.com",
-    "ip" : "23.48.203.166"
+    "ip" : "23.48.104.199"
   },
   {
     "hostname" : "sophos.com",
-    "ip" : "23.48.203.186"
+    "ip" : "23.48.104.213"
   },
   {
     "hostname" : "sophos.com",
@@ -3385,7 +3377,7 @@
   },
   {
     "hostname" : "static.nike.com",
-    "ip" : "2a04:4e42:79::536"
+    "ip" : "2a04:4e42:95::536"
   },
   {
     "hostname" : "static.ubnt.com",
@@ -3421,43 +3413,43 @@
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:2600:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:600:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:3400:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:2400:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:4400:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:2e00:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:5000:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:3e00:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:a000:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:b600:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:a400:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:dc00:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:ca00:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:f200:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.ui.com",
-    "ip" : "2600:9000:286d:ce00:19:941a:1ac0:93a1"
+    "ip" : "2600:9000:286d:fa00:19:941a:1ac0:93a1"
   },
   {
     "hostname" : "static.whatsapp.net",
-    "ip" : "57.145.3.32"
+    "ip" : "57.144.231.32"
   },
   {
     "hostname" : "static.whatsapp.net",
-    "ip" : "2a03:2880:f381:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f35a:120:face:b00c:0:167"
   },
   {
     "hostname" : "statsig.com",
@@ -3469,11 +3461,11 @@
   },
   {
     "hostname" : "status.openai.com",
-    "ip" : "66.33.60.194"
+    "ip" : "66.33.60.129"
   },
   {
     "hostname" : "status.openai.com",
-    "ip" : "76.76.21.93"
+    "ip" : "76.76.21.22"
   },
   {
     "hostname" : "statusz.suno.ai",
@@ -3513,15 +3505,15 @@
   },
   {
     "hostname" : "stripe.com",
-    "ip" : "198.137.150.231"
+    "ip" : "198.137.150.111"
   },
   {
     "hostname" : "stripe.com",
-    "ip" : "198.202.176.231"
+    "ip" : "198.202.176.111"
   },
   {
     "hostname" : "stripe.network",
-    "ip" : "54.187.159.182"
+    "ip" : "54.186.23.98"
   },
   {
     "hostname" : "studio-api-prod.suno.com",
@@ -4061,11 +4053,11 @@
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "32.185.59.67"
+    "ip" : "32.185.49.48"
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "35.80.182.114"
+    "ip" : "32.189.184.95"
   },
   {
     "hostname" : "trace.svc.ui.com",
@@ -4077,11 +4069,15 @@
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "52.25.158.219"
+    "ip" : "54.68.116.124"
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "54.68.116.124"
+    "ip" : "54.149.16.199"
+  },
+  {
+    "hostname" : "trace.svc.ui.com",
+    "ip" : "54.202.0.35"
   },
   {
     "hostname" : "trace.svc.ui.com",
@@ -4089,11 +4085,19 @@
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "100.21.49.235"
+    "ip" : "2600:1f14:598:a400:43e2:aa13:a9b2:2742"
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "2600:1f14:598:a400:97d3:b78b:ea71:d6fa"
+    "ip" : "2600:1f14:598:a400:8d2c:7b99:cb1a:8b5e"
+  },
+  {
+    "hostname" : "trace.svc.ui.com",
+    "ip" : "2600:1f14:598:a401:4f3a:d916:7644:fc20"
+  },
+  {
+    "hostname" : "trace.svc.ui.com",
+    "ip" : "2600:1f14:598:a401:df17:34ef:b109:aacc"
   },
   {
     "hostname" : "trace.svc.ui.com",
@@ -4105,19 +4109,7 @@
   },
   {
     "hostname" : "trace.svc.ui.com",
-    "ip" : "2600:1f14:598:a402:e7b6:501:d1d1:22f"
-  },
-  {
-    "hostname" : "trace.svc.ui.com",
-    "ip" : "2600:1f14:598:a402:f6cf:94ac:2cee:85ae"
-  },
-  {
-    "hostname" : "trace.svc.ui.com",
     "ip" : "2600:1f14:598:a403:34be:133a:e991:ce9f"
-  },
-  {
-    "hostname" : "trace.svc.ui.com",
-    "ip" : "2600:1f14:598:a403:ca48:23f7:6be0:73d0"
   },
   {
     "hostname" : "trace.svc.ui.com",
@@ -4173,35 +4165,35 @@
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:1600:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:e00:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:2a00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:3400:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:4c00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:6200:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:6400:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:6a00:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:7e00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:a200:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:a000:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:b400:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:a600:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:d400:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "ui.com",
-    "ip" : "2600:9000:250b:d800:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:fa00:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "uizard.io",
@@ -4237,43 +4229,43 @@
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:3800:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:1600:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:4c00:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:2c00:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:7a00:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:4800:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:8e00:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:5e00:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:9600:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:6400:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:9c00:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:b400:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:ae00:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:b600:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "unifi.ui.com",
-    "ip" : "2600:9000:286a:b200:6:2c98:ce80:93a1"
+    "ip" : "2600:9000:286a:fc00:6:2c98:ce80:93a1"
   },
   {
     "hostname" : "update.code.visualstudio.com",
-    "ip" : "150.171.109.119"
+    "ip" : "150.171.109.74"
   },
   {
     "hostname" : "update.code.visualstudio.com",
-    "ip" : "2603:1061:14:72::1"
+    "ip" : "2603:1061:14:49::1"
   },
   {
     "hostname" : "updates.tdesktop.com",
@@ -4285,19 +4277,19 @@
   },
   {
     "hostname" : "valid.apple.com",
-    "ip" : "17.253.21.141"
+    "ip" : "17.253.21.135"
   },
   {
     "hostname" : "valid.apple.com",
-    "ip" : "17.253.21.146"
-  },
-  {
-    "hostname" : "valid.apple.com",
-    "ip" : "2620:149:a10:f000::141"
+    "ip" : "17.253.21.139"
   },
   {
     "hostname" : "valid.apple.com",
     "ip" : "2620:149:a10:f000::145"
+  },
+  {
+    "hostname" : "valid.apple.com",
+    "ip" : "2620:149:a10:f000::147"
   },
   {
     "hostname" : "virustotal.com",
@@ -4329,15 +4321,15 @@
   },
   {
     "hostname" : "vscode.dev",
-    "ip" : "150.171.109.113"
+    "ip" : "150.171.109.116"
   },
   {
     "hostname" : "wa.me",
-    "ip" : "57.144.231.32"
+    "ip" : "57.144.199.32"
   },
   {
     "hostname" : "wa.me",
-    "ip" : "2a03:2880:f31d:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f36d:120:face:b00c:0:167"
   },
   {
     "hostname" : "wallet.tg",
@@ -4397,11 +4389,11 @@
   },
   {
     "hostname" : "web.whatsapp.com",
-    "ip" : "57.144.75.32"
+    "ip" : "57.144.231.32"
   },
   {
     "hostname" : "web.whatsapp.com",
-    "ip" : "2a03:2880:f31d:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f35a:120:face:b00c:0:167"
   },
   {
     "hostname" : "webservices.aptoide.com",
@@ -4425,15 +4417,15 @@
   },
   {
     "hostname" : "whatsapp.com",
-    "ip" : "2a03:2880:f373:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f31e:120:face:b00c:0:167"
   },
   {
     "hostname" : "whatsapp.net",
-    "ip" : "57.144.231.32"
+    "ip" : "57.144.79.32"
   },
   {
     "hostname" : "whatsapp.net",
-    "ip" : "2a03:2880:f31d:120:face:b00c:0:167"
+    "ip" : "2a03:2880:f31e:120:face:b00c:0:167"
   },
   {
     "hostname" : "windows.net",
@@ -4645,35 +4637,35 @@
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:c00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:800:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:e00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:1000:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:1e00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:5a00:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:2a00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:6600:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:6a00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:6800:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:7200:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:7400:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:ba00:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:ac00:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.ui.com",
-    "ip" : "2600:9000:250b:c600:1c:894d:51c0:93a1"
+    "ip" : "2600:9000:250b:b600:1c:894d:51c0:93a1"
   },
   {
     "hostname" : "www.wordfence.com",
@@ -4717,67 +4709,67 @@
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "192.178.155.91"
+    "ip" : "142.251.163.91"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "192.178.155.93"
+    "ip" : "142.251.163.93"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "192.178.155.136"
+    "ip" : "142.251.163.136"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "192.178.155.190"
+    "ip" : "142.251.163.190"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "2607:f8b0:4004:c1d::5b"
+    "ip" : "2607:f8b0:4004:c21::5b"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "2607:f8b0:4004:c1d::5d"
+    "ip" : "2607:f8b0:4004:c21::5d"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "2607:f8b0:4004:c1d::88"
+    "ip" : "2607:f8b0:4004:c21::88"
   },
   {
     "hostname" : "youtu.be",
-    "ip" : "2607:f8b0:4004:c1d::be"
+    "ip" : "2607:f8b0:4004:c21::be"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "172.253.63.91"
+    "ip" : "172.253.62.91"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "172.253.63.93"
+    "ip" : "172.253.62.93"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "172.253.63.136"
+    "ip" : "172.253.62.136"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "172.253.63.190"
+    "ip" : "172.253.62.190"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "2607:f8b0:4004:c1f::5b"
+    "ip" : "2607:f8b0:4004:c0b::5b"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "2607:f8b0:4004:c1f::5d"
+    "ip" : "2607:f8b0:4004:c0b::5d"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "2607:f8b0:4004:c1f::88"
+    "ip" : "2607:f8b0:4004:c0b::88"
   },
   {
     "hostname" : "youtube-nocookie.com",
-    "ip" : "2607:f8b0:4004:c1f::be"
+    "ip" : "2607:f8b0:4004:c0b::be"
   },
   {
     "hostname" : "youtube.com",
